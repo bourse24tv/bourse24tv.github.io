@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bourse24.tv — Portail officiel, comparatifs courtiers &amp; outils marchés financiers</title>
+  <meta name="description" content="Hub éditorial officiel de Bourse24.tv : actualités CAC 40 et Wall Street, comparatifs indépendants de courtiers en Bourse, CTO, ETF, crypto et simulateurs financiers.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://bourse24tv.github.io/">
+  <style>
+    :root {
+      --bg: #0b1220;
+      --surface: #111a2e;
+      --card: #16223b;
+      --border: #253659;
+      --text: #e8eef9;
+      --muted: #9fb0d0;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #172554 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 48px 0 40px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(28px, 4vw, 40px);
+      line-height: 1.2;
+    }
+    .lead {
+      margin: 0 0 22px;
+      max-width: 760px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #082f49;
+    }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    main { padding: 40px 0 56px; }
+    section { margin-bottom: 42px; }
+    h2 {
+      font-size: 22px;
+      margin: 0 0 14px;
+      color: #f8fafc;
+      border-left: 4px solid var(--accent);
+      padding-left: 12px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      color: #ffffff;
+    }
+    .card p {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+    a.inline-link {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    a.inline-link:hover { text-decoration: underline; }
+    .pillar-list {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 24px;
+    }
+    .pillar-list ul {
+      margin: 10px 0 0;
+      padding-left: 20px;
+    }
+    .pillar-list li { margin-bottom: 10px; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0 36px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <span class="badge">Portail Éditorial Officiel • Finance &amp; Marchés</span>
+      <h1>Bourse24.tv — Actualités des marchés, comparatifs courtiers &amp; outils d'analyse</h1>
+      <p class="lead">
+        Bienvenue sur la vitrine GitHub Pages dédiée à <a class="inline-link" href="https://www.bourse24.tv/">Bourse24.tv</a>, média francophone consacré à l'actualité boursière (CAC 40, Euronext, Wall Street), aux ETF, aux comptes-titres et aux plateformes d'investissement régulées.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://www.bourse24.tv/">Accéder à Bourse24.tv</a>
+        <a class="btn btn-secondary" href="https://www.bourse24.tv/outils-simulateurs/">Ouvrir les simulateurs Bourse</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Comparatifs &amp; guides d'investissement vérifiés</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Courtiers en Bourse</h3>
+          <p>Analyse détaillée des frais de courtage, de l'enveloppe PEA/CTO, des places boursières accessibles et de la régulation AMF.</p>
+          <a class="inline-link" href="https://www.bourse24.tv/meilleurs-courtiers-bourse-comparatif/">Voir le comparatif des meilleurs courtiers en Bourse &rarr;</a>
+        </article>
+        <article class="card">
+          <h3>Comptes-Titres Ordinaires (CTO)</h3>
+          <p>Classement des offres CTO pour investir sur les actions internationales, les obligations et les ETF sans plafond de versement.</p>
+          <a class="inline-link" href="https://www.bourse24.tv/meilleurs-comptes-titres-cto/">Découvrir les meilleurs CTO 2026 &rarr;</a>
+        </article>
+        <article class="card">
+          <h3>ETF S&amp;P 500 &amp; indices US</h3>
+          <p>Comparaison des principaux ETF répliquant le S&amp;P 500 accessibles depuis la France (frais de gestion, encours, éligibilité PEA ou CTO).</p>
+          <a class="inline-link" href="https://www.bourse24.tv/meilleurs-etf-sp500-france/">Comparer 10 ETF S&amp;P 500 en France &rarr;</a>
+        </article>
+        <article class="card">
+          <h3>Plateformes crypto autorisées</h3>
+          <p>Tour d'horizon des prestataires enregistrés ou agréés en France (PSAN / MiCA) pour acheter et conserver des actifs numériques.</p>
+          <a class="inline-link" href="https://www.bourse24.tv/meilleures-plateformes-crypto-autorisees-france/">Consulter le top 10 des plateformes crypto autorisées &rarr;</a>
+        </article>
+        <article class="card">
+          <h3>Screeners d'actions gratuits</h3>
+          <p>Sélection d'outils de filtrage fondamental et technique pour repérer des valeurs cotées selon leurs ratios financiers.</p>
+          <a class="inline-link" href="https://www.bourse24.tv/meilleurs-screeners-actions-gratuits/">Explorer les 10 meilleurs screeners d'actions gratuits &rarr;</a>
+        </article>
+        <article class="card">
+          <h3>Outils &amp; simulateurs financiers</h3>
+          <p>Calculateurs d'intérêts composés, rendement réel, frais de courtage et allocation de portefeuille accessibles en ligne.</p>
+          <a class="inline-link" href="https://www.bourse24.tv/outils-simulateurs/">Utiliser les outils et simulateurs Bourse24 &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Rubriques piliers de Bourse24.tv</h2>
+      <div class="pillar-list">
+        <p>Retrouvez l'ensemble des analyses quotidiennes et dossiers pratiques directement sur <a class="inline-link" href="https://www.bourse24.tv/">le portail d'information boursière Bourse24</a> :</p>
+        <ul>
+          <li><strong><a class="inline-link" href="https://www.bourse24.tv/courtiers-outils/">Courtiers et outils d'investissement</a></strong> — Dossiers complets sur les intermédiaires financiers, ETF et logiciels d'analyse.</li>
+          <li><strong><a class="inline-link" href="https://www.bourse24.tv/marches-france/">Marchés France &amp; CAC 40</a></strong> — Suivi des grandes capitalisations parisiennes, résultats trimestriels et tendances Euronext.</li>
+          <li><strong><a class="inline-link" href="https://www.bourse24.tv/marches-etats-unis/">Marchés États-Unis (Wall Street)</a></strong> — Décryptage du S&amp;P 500, du Nasdaq 100, des valeurs technologiques et de la politique de la Fed.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 <a class="inline-link" href="https://www.bourse24.tv/">Bourse24.tv</a> — Page officielle hébergée sur GitHub Pages (<a class="inline-link" href="https://github.com/bourse24tv/bourse24tv.github.io">dépôt bourse24tv.github.io</a>). Contenu informatif ne constituant pas un conseil en investissement.</p>
+    </div>
+  </footer>
+</body>
+</html>
